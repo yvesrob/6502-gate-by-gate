@@ -4,6 +4,12 @@ This is the code of Gate by Gate, a video series and a book in which we write a 
 
 We start with a single gate and a blinking LED. By chapter 23, the computer shows its picture on an HDMI screen, reads a USB keyboard and runs the BASIC that Microsoft wrote for the 6502. The processor is our own, written line by line.
 
+## New: the Tang Nano 9K, and LCD screens
+
+**The finished computer now also runs on the smaller Tang Nano 9K**, over HDMI or on Sipeed's 7-inch LCD, and on the Tang Nano 20K with Sipeed's 4.3-inch or 7-inch LCD. Same processor, same monitor, same Microsoft BASIC; on the 9K, 24 KB of RAM instead of 32. The keyboard also knows two layouts now, US and Portuguese, switched with Ctrl+U and Ctrl+P. Everything is in [`other-boards/`](other-boards/), with the pins and the wiring.
+
+**If you have a 9K, you can follow the book as it is.** The ideas and the code of the chapters stay the same; what changes is the board: its pins, its buttons, and how much memory its chip has. From chapter 17, when the picture joins the processor, the RAM goes down to 24 KB to fit. `other-boards/README.md` says what to change, chapter by chapter. Video: https://youtu.be/3gpWtbCEMbU
+
 The code grows one chapter at a time. Each folder holds the code as it stands at the end of its chapter, with its test benches and its Makefile. Each folder also stands on its own: when a chapter needs a file from an earlier one, it keeps its own copy.
 
 ## Where it stands

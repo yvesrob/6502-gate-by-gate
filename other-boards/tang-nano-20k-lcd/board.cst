@@ -1,0 +1,63 @@
+// Not in the book: chapter 23's pins, without the HDMI
+// socket, and with Sipeed's 40-pin LCD connector instead. The pins of the LCD
+// come from Sipeed's example (rgb_lcd/lcd_480_272/color_bar/src/
+// tang_nano_20K_LCD.cst in sipeed/TangNano-20K-example). Red 0 would be pin
+// 42, which stays the keyboard's wire.
+IO_LOC  "clk" 4;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "btn1" 88;
+IO_PORT "btn1" IO_TYPE=LVCMOS33;
+IO_LOC  "btn2" 87;
+IO_PORT "btn2" IO_TYPE=LVCMOS33;
+IO_LOC  "uart_rx" 70;
+IO_PORT "uart_rx" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "uart_tx" 69;
+IO_PORT "uart_tx" IO_TYPE=LVCMOS33;
+IO_LOC  "keyboard_rx" 42;
+IO_PORT "keyboard_rx" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC  "led[0]" 15;
+IO_PORT "led[0]" DRIVE=8 IO_TYPE=LVCMOS33;
+IO_LOC  "led[1]" 16;
+IO_PORT "led[1]" DRIVE=8 IO_TYPE=LVCMOS33;
+IO_LOC  "led[2]" 17;
+IO_PORT "led[2]" DRIVE=8 IO_TYPE=LVCMOS33;
+IO_LOC  "led[3]" 18;
+IO_PORT "led[3]" DRIVE=8 IO_TYPE=LVCMOS33;
+IO_LOC  "led[4]" 19;
+IO_PORT "led[4]" DRIVE=8 IO_TYPE=LVCMOS33;
+IO_LOC  "led[5]" 20;
+IO_PORT "led[5]" DRIVE=8 IO_TYPE=LVCMOS33;
+IO_LOC  "lcd_r[4]" 38;
+IO_PORT "lcd_r[4]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_r[3]" 39;
+IO_PORT "lcd_r[3]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_r[2]" 40;
+IO_PORT "lcd_r[2]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_r[1]" 41;
+IO_PORT "lcd_r[1]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_g[5]" 32;
+IO_PORT "lcd_g[5]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_g[4]" 33;
+IO_PORT "lcd_g[4]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_g[3]" 34;
+IO_PORT "lcd_g[3]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_g[2]" 35;
+IO_PORT "lcd_g[2]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_g[1]" 36;
+IO_PORT "lcd_g[1]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_g[0]" 37;
+IO_PORT "lcd_g[0]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_b[4]" 27;
+IO_PORT "lcd_b[4]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_b[3]" 28;
+IO_PORT "lcd_b[3]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_b[2]" 29;
+IO_PORT "lcd_b[2]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_b[1]" 30;
+IO_PORT "lcd_b[1]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_b[0]" 31;
+IO_PORT "lcd_b[0]" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_de" 48;
+IO_PORT "lcd_de" IO_TYPE=LVCMOS33 DRIVE=8;
+IO_LOC  "lcd_clk" 77;
+IO_PORT "lcd_clk" IO_TYPE=LVCMOS33 DRIVE=8;
