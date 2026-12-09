@@ -68,6 +68,8 @@ make keep-count    # or write it into the board's permanent memory
 
 A circuit sent with `flash` is gone when the board loses power. `keep` makes it stay.
 
+On Windows, read `WINDOWS.md` first: the board needs another USB driver, and the Windows version of the suite has no `make`.
+
 The circuits have other names in the other chapters: the top of each Makefile lists them. Everything the tools write goes into a `build` folder inside the chapter.
 
 ## The videos and the book
